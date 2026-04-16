@@ -1,0 +1,21 @@
+{
+  "name": "react-router-dom",
+  "version": "1.0.0",
+  "description": "A Simple Project to Understand React Router Dom",
+  "license": "ISC",
+  "author": "Syed",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "start": "npx parcel index.html",
+    "build": "npx parcel build index.html"
+  },
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^6.30.3"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
